@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="aibednovaPW1" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sEB-S9-tTj">
+                                <rect key="frame" x="-63" y="396" width="506" height="95"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.1275717494112992" green="0.1627320311391296" blue="0.17104945231958768" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Qu8-KU-vFS">
+                                <rect key="frame" x="92" y="594" width="210" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.609838112113402" green="0.31490190333165136" blue="0.44552428933423444" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Change building corners">
+                                    <color key="baseForegroundColor" red="1" green="0.82169726563766643" blue="0.82638451161781168" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="changeCornersButtonWasPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ku7-q8-QnM"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="xUg-Ja-Uj6">
+                                <rect key="frame" x="16" y="271" width="50" height="157"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Ph2-Wa-RUs">
+                                        <rect key="frame" x="4" y="4" width="16" height="23"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="V7g-n2-aM3">
+                                        <rect key="frame" x="4" y="35" width="16" height="23"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="PgZ-yB-AhW">
+                                        <rect key="frame" x="28" y="4" width="16" height="23"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZHK-Np-9Dj">
+                                        <rect key="frame" x="4" y="66" width="16" height="23"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="t3M-iw-bW4">
+                                        <rect key="frame" x="4" y="97" width="16" height="23"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="nrj-u6-Uwb">
+                                        <rect key="frame" x="4" y="126" width="16" height="23"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" red="0.47088434278350511" green="0.3257455298879825" blue="0.43459963955962444" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="5pS-nh-zVs">
+                                <rect key="frame" x="74" y="370" width="93" height="58"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="lqz-y5-MdO">
+                                        <rect key="frame" x="49" y="8" width="20" height="13"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Pph-fv-97G">
+                                        <rect key="frame" x="49" y="29" width="20" height="13"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" red="0.40477391861122419" green="0.44062097293814428" blue="0.23694385614669417" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sdx-Wo-ofu">
+                                <rect key="frame" x="175" y="303" width="66" height="125"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Tr2-KI-SOL">
+                                        <rect key="frame" x="39" y="4" width="19" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Rid-qD-R3Z">
+                                        <rect key="frame" x="8" y="37" width="19" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="pG9-Mc-B36">
+                                        <rect key="frame" x="8" y="4" width="19" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="hSS-wJ-SMC">
+                                        <rect key="frame" x="39" y="37" width="19" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" red="0.17458651782459578" green="0.33420621916995036" blue="0.43943298969072164" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.12470808410000001" green="0.23872529100000001" blue="0.31388933629999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="tVN-7d-oKq">
+                                <rect key="frame" x="249" y="350" width="64" height="78"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Mnu-Oe-mOk">
+                                        <rect key="frame" x="30" y="4" width="17" height="12"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Y03-2z-dJU">
+                                        <rect key="frame" x="30" y="22" width="17" height="12"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="qB8-Mw-QxX">
+                                        <rect key="frame" x="8" y="20" width="17" height="12"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Gkd-ER-msf">
+                                        <rect key="frame" x="30" y="40" width="17" height="12"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="s6W-Pb-gyr">
+                                        <rect key="frame" x="8" y="40" width="17" height="12"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ERq-uu-aKD">
+                                        <rect key="frame" x="8" y="4" width="17" height="12"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBrownColor"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="M7f-Ru-5do">
+                                <rect key="frame" x="321" y="236" width="63" height="192"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8WY-Uq-ixE">
+                                        <rect key="frame" x="8" y="8" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="6PG-XT-w0T">
+                                        <rect key="frame" x="8" y="48" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bMA-Na-7xZ">
+                                        <rect key="frame" x="27" y="48" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ysU-eR-owD">
+                                        <rect key="frame" x="27" y="8" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="o5C-21-2Hl">
+                                        <rect key="frame" x="46" y="8" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="soq-AI-Voc">
+                                        <rect key="frame" x="46" y="48" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" red="0.5489690721649485" green="0.45891041962891671" blue="0.15071159440664045" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="hPZ-XZ-Ebs">
+                                <rect key="frame" x="42" y="301" width="77" height="144"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="qxo-FD-da1">
+                                        <rect key="frame" x="8" y="8" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="KP7-HA-Jey">
+                                        <rect key="frame" x="34" y="8" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="PbK-Ik-Gkj">
+                                        <rect key="frame" x="60" y="8" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZqL-fA-m6r">
+                                        <rect key="frame" x="8" y="48" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="vjx-bb-gIO">
+                                        <rect key="frame" x="34" y="48" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2ag-qX-NVt">
+                                        <rect key="frame" x="60" y="48" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="aMm-b8-ST9">
+                                        <rect key="frame" x="34" y="84" width="9" height="25"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" red="0.15096325961638321" green="0.28898485896059994" blue="0.37997342139175261" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="FPN-JN-Czo">
+                                <rect key="frame" x="146" y="379" width="124" height="66"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="LYj-19-2JD">
+                                        <rect key="frame" x="8" y="8" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="vAN-Bm-Ybe">
+                                        <rect key="frame" x="82" y="8" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="FJJ-Pd-Wzf">
+                                        <rect key="frame" x="45" y="26" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="KBc-6Z-hgE">
+                                        <rect key="frame" x="8" y="26" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fsl-ez-6xA">
+                                        <rect key="frame" x="45" y="8" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="H1p-u9-ema">
+                                        <rect key="frame" x="82" y="26" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="9l0-mu-0Sk">
+                                        <rect key="frame" x="8" y="44" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="reN-yh-fT0">
+                                        <rect key="frame" x="45" y="44" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4g4-SU-l78">
+                                        <rect key="frame" x="82" y="44" width="34" height="14"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" red="0.49043572809278346" green="0.33927066926715083" blue="0.45264446338637532" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4gI-xp-WAo">
+                                <rect key="frame" x="296" y="306" width="81" height="139"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="YAK-IX-UzL">
+                                        <rect key="frame" x="32" y="10" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="7QT-55-yoY">
+                                        <rect key="frame" x="59" y="10" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="79j-bo-BbM">
+                                        <rect key="frame" x="8" y="10" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8Vg-5x-LOg">
+                                        <rect key="frame" x="8" y="42" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Qji-1h-tRd">
+                                        <rect key="frame" x="32" y="42" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="8qF-2a-xLB">
+                                        <rect key="frame" x="57" y="42" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="EuI-Ne-2Ad">
+                                        <rect key="frame" x="8" y="74" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="48F-XN-N6I">
+                                        <rect key="frame" x="32" y="74" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ZgT-Bp-xZ1">
+                                        <rect key="frame" x="57" y="74" width="16" height="24"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" red="0.40962018131177441" green="0.44589642396907214" blue="0.23978072907592846" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="m4v-Up-xbL">
+                                <rect key="frame" x="42" y="93" width="48" height="46"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150522232056" green="0.90288453409187719" blue="0.52177053677154006" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="4lz-tg-ACl">
+                                <rect key="frame" x="192" y="95" width="10" height="15"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150519999997" green="0.90288453410000002" blue="0.52177053679999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="bc3-iP-qHC">
+                                <rect key="frame" x="138" y="166" width="10" height="15"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150519999997" green="0.90288453410000002" blue="0.52177053679999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="JFx-Wa-9Ax">
+                                <rect key="frame" x="253" y="249" width="7" height="8"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150519999997" green="0.90288453410000002" blue="0.52177053679999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="hmz-Ql-AXO">
+                                <rect key="frame" x="367" y="188" width="10" height="15"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150519999997" green="0.90288453410000002" blue="0.52177053679999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="vOg-pd-w8P">
+                                <rect key="frame" x="303" y="118" width="10" height="15"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150519999997" green="0.90288453410000002" blue="0.52177053679999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="rj0-nF-sdM">
+                                <rect key="frame" x="47" y="216" width="10" height="15"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150519999997" green="0.90288453410000002" blue="0.52177053679999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="uwg-2A-xGR">
+                                <rect key="frame" x="288" y="99" width="10" height="7"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.96841150519999997" green="0.90288453410000002" blue="0.52177053679999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="far-aj-2I7">
+                                <rect key="frame" x="84" y="522" width="225" height="44"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.49043572810000002" green="0.40783499413566843" blue="0.31532902596628409" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Switch lights" cornerStyle="fixed">
+                                    <color key="baseForegroundColor" red="0.96611279249191284" green="0.81566890505482015" blue="0.0071452823078488629" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="switchLightsButtonWasPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="R6O-K5-eyb"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.20428369111011482" green="0.21610095327785375" blue="0.30844610099939951" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                    </view>
+                    <connections>
+                        <outlet property="changeCornersButton" destination="Qu8-KU-vFS" id="nFt-Rk-hDO"/>
+                        <outlet property="switchLightsButton" destination="far-aj-2I7" id="CXC-bA-AzN"/>
+                        <outletCollection property="windowsViews" destination="qxo-FD-da1" collectionClass="NSMutableArray" id="mK7-Gp-Hh2"/>
+                        <outletCollection property="windowsViews" destination="KP7-HA-Jey" collectionClass="NSMutableArray" id="vKu-J5-s1Z"/>
+                        <outletCollection property="windowsViews" destination="PbK-Ik-Gkj" collectionClass="NSMutableArray" id="UHR-4y-nEq"/>
+                        <outletCollection property="windowsViews" destination="2ag-qX-NVt" collectionClass="NSMutableArray" id="aeL-ca-wz8"/>
+                        <outletCollection property="windowsViews" destination="vjx-bb-gIO" collectionClass="NSMutableArray" id="ksu-Kb-Nri"/>
+                        <outletCollection property="windowsViews" destination="ZqL-fA-m6r" collectionClass="NSMutableArray" id="en8-24-mQd"/>
+                        <outletCollection property="windowsViews" destination="aMm-b8-ST9" collectionClass="NSMutableArray" id="rJu-gT-QBm"/>
+                        <outletCollection property="windowsViews" destination="PgZ-yB-AhW" collectionClass="NSMutableArray" id="o6Y-zs-5l4"/>
+                        <outletCollection property="windowsViews" destination="Ph2-Wa-RUs" collectionClass="NSMutableArray" id="rT9-FA-8k0"/>
+                        <outletCollection property="windowsViews" destination="V7g-n2-aM3" collectionClass="NSMutableArray" id="GZJ-ly-2Db"/>
+                        <outletCollection property="windowsViews" destination="ZHK-Np-9Dj" collectionClass="NSMutableArray" id="XZ0-oD-gJp"/>
+                        <outletCollection property="windowsViews" destination="t3M-iw-bW4" collectionClass="NSMutableArray" id="NUF-RO-KzZ"/>
+                        <outletCollection property="windowsViews" destination="nrj-u6-Uwb" collectionClass="NSMutableArray" id="tK4-Cv-1a1"/>
+                        <outletCollection property="windowsViews" destination="LYj-19-2JD" collectionClass="NSMutableArray" id="wKJ-c2-HSx"/>
+                        <outletCollection property="windowsViews" destination="fsl-ez-6xA" collectionClass="NSMutableArray" id="OFe-Db-5AA"/>
+                        <outletCollection property="windowsViews" destination="vAN-Bm-Ybe" collectionClass="NSMutableArray" id="Bcz-tJ-e0T"/>
+                        <outletCollection property="windowsViews" destination="KBc-6Z-hgE" collectionClass="NSMutableArray" id="RgD-KF-lbo"/>
+                        <outletCollection property="windowsViews" destination="FJJ-Pd-Wzf" collectionClass="NSMutableArray" id="laE-XK-DfL"/>
+                        <outletCollection property="windowsViews" destination="H1p-u9-ema" collectionClass="NSMutableArray" id="T6T-9B-nS2"/>
+                        <outletCollection property="windowsViews" destination="9l0-mu-0Sk" collectionClass="NSMutableArray" id="m9g-pp-7YC"/>
+                        <outletCollection property="windowsViews" destination="reN-yh-fT0" collectionClass="NSMutableArray" id="cFf-ok-iiK"/>
+                        <outletCollection property="windowsViews" destination="4g4-SU-l78" collectionClass="NSMutableArray" id="gw9-aR-7Dh"/>
+                        <outletCollection property="windowsViews" destination="79j-bo-BbM" collectionClass="NSMutableArray" id="w1r-Ok-gmH"/>
+                        <outletCollection property="windowsViews" destination="YAK-IX-UzL" collectionClass="NSMutableArray" id="ZF7-Ot-EZl"/>
+                        <outletCollection property="windowsViews" destination="7QT-55-yoY" collectionClass="NSMutableArray" id="rdo-5A-tIx"/>
+                        <outletCollection property="windowsViews" destination="8Vg-5x-LOg" collectionClass="NSMutableArray" id="ZvZ-2O-xH6"/>
+                        <outletCollection property="windowsViews" destination="Qji-1h-tRd" collectionClass="NSMutableArray" id="zLn-33-zub"/>
+                        <outletCollection property="windowsViews" destination="8qF-2a-xLB" collectionClass="NSMutableArray" id="9eQ-th-Cos"/>
+                        <outletCollection property="windowsViews" destination="EuI-Ne-2Ad" collectionClass="NSMutableArray" id="TvQ-gh-hgg"/>
+                        <outletCollection property="windowsViews" destination="48F-XN-N6I" collectionClass="NSMutableArray" id="8ae-WN-GqY"/>
+                        <outletCollection property="windowsViews" destination="ZgT-Bp-xZ1" collectionClass="NSMutableArray" id="sPq-a7-7HG"/>
+                        <outletCollection property="housesViews" destination="4gI-xp-WAo" collectionClass="NSMutableArray" id="I2V-rG-q77"/>
+                        <outletCollection property="housesViews" destination="M7f-Ru-5do" collectionClass="NSMutableArray" id="sHE-TO-jPn"/>
+                        <outletCollection property="housesViews" destination="tVN-7d-oKq" collectionClass="NSMutableArray" id="Vdt-29-Ld5"/>
+                        <outletCollection property="housesViews" destination="FPN-JN-Czo" collectionClass="NSMutableArray" id="rOS-40-e6Y"/>
+                        <outletCollection property="housesViews" destination="sdx-Wo-ofu" collectionClass="NSMutableArray" id="mL9-dW-bdf"/>
+                        <outletCollection property="housesViews" destination="5pS-nh-zVs" collectionClass="NSMutableArray" id="Jrh-JX-UVq"/>
+                        <outletCollection property="housesViews" destination="hPZ-XZ-Ebs" collectionClass="NSMutableArray" id="Q0n-ed-R0Y"/>
+                        <outletCollection property="housesViews" destination="xUg-Ja-Uj6" collectionClass="NSMutableArray" id="NTr-Hp-uJs"/>
+                        <outletCollection property="windowsViews" destination="lqz-y5-MdO" collectionClass="NSMutableArray" id="AAM-5W-wLa"/>
+                        <outletCollection property="windowsViews" destination="Pph-fv-97G" collectionClass="NSMutableArray" id="xHt-GC-r7o"/>
+                        <outletCollection property="windowsViews" destination="Ph2-Wa-RUs" collectionClass="NSMutableArray" id="c66-aC-8Bd"/>
+                        <outletCollection property="windowsViews" destination="pG9-Mc-B36" collectionClass="NSMutableArray" id="9bJ-VB-lwT"/>
+                        <outletCollection property="windowsViews" destination="Rid-qD-R3Z" collectionClass="NSMutableArray" id="KhH-hS-9Be"/>
+                        <outletCollection property="windowsViews" destination="Tr2-KI-SOL" collectionClass="NSMutableArray" id="mco-nt-A4e"/>
+                        <outletCollection property="windowsViews" destination="hSS-wJ-SMC" collectionClass="NSMutableArray" id="9iW-GZ-fgF"/>
+                        <outletCollection property="windowsViews" destination="ERq-uu-aKD" collectionClass="NSMutableArray" id="Cd2-sk-LAf"/>
+                        <outletCollection property="windowsViews" destination="Mnu-Oe-mOk" collectionClass="NSMutableArray" id="sUg-QK-fWS"/>
+                        <outletCollection property="windowsViews" destination="qB8-Mw-QxX" collectionClass="NSMutableArray" id="O4w-rf-J5a"/>
+                        <outletCollection property="windowsViews" destination="Y03-2z-dJU" collectionClass="NSMutableArray" id="9Y5-8h-XN3"/>
+                        <outletCollection property="windowsViews" destination="Gkd-ER-msf" collectionClass="NSMutableArray" id="oX3-Yh-vWM"/>
+                        <outletCollection property="windowsViews" destination="s6W-Pb-gyr" collectionClass="NSMutableArray" id="5X7-Ih-jVf"/>
+                        <outletCollection property="windowsViews" destination="8WY-Uq-ixE" collectionClass="NSMutableArray" id="hMv-QA-RnV"/>
+                        <outletCollection property="windowsViews" destination="ysU-eR-owD" collectionClass="NSMutableArray" id="KgZ-Lb-Y7O"/>
+                        <outletCollection property="windowsViews" destination="o5C-21-2Hl" collectionClass="NSMutableArray" id="ktO-bA-akS"/>
+                        <outletCollection property="windowsViews" destination="soq-AI-Voc" collectionClass="NSMutableArray" id="kS1-BT-73C"/>
+                        <outletCollection property="windowsViews" destination="bMA-Na-7xZ" collectionClass="NSMutableArray" id="hjJ-j9-TqC"/>
+                        <outletCollection property="windowsViews" destination="6PG-XT-w0T" collectionClass="NSMutableArray" id="ezz-BV-oc7"/>
+                        <outletCollection property="starsViews" destination="m4v-Up-xbL" collectionClass="NSMutableArray" id="CBL-1g-CoY"/>
+                        <outletCollection property="starsViews" destination="rj0-nF-sdM" collectionClass="NSMutableArray" id="MWt-LV-XpC"/>
+                        <outletCollection property="starsViews" destination="bc3-iP-qHC" collectionClass="NSMutableArray" id="3kO-ZS-eDD"/>
+                        <outletCollection property="starsViews" destination="4lz-tg-ACl" collectionClass="NSMutableArray" id="KXe-to-APq"/>
+                        <outletCollection property="starsViews" destination="uwg-2A-xGR" collectionClass="NSMutableArray" id="mRO-Yu-JvN"/>
+                        <outletCollection property="starsViews" destination="vOg-pd-w8P" collectionClass="NSMutableArray" id="ApQ-dY-mBD"/>
+                        <outletCollection property="starsViews" destination="JFx-Wa-9Ax" collectionClass="NSMutableArray" id="3qg-pb-YY3"/>
+                        <outletCollection property="starsViews" destination="hmz-Ql-AXO" collectionClass="NSMutableArray" id="bJq-1k-R9d"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="113.74045801526717" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBrownColor">
+            <color red="0.63529411759999999" green="0.51764705879999995" blue="0.36862745099999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
