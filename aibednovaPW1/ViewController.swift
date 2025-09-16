@@ -24,12 +24,13 @@ class ViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         
+        self.switchLightsButton.setTitle("Change lights", for: .normal)
         changeStarsCornerRadius()
     }
     
     // MARK: constants
     private enum constants {
-        static let animationDuration: CGFloat = 1
+        static let animationDuration: CGFloat = 2
         static let minHexValue: Int = 0xFFD700 // golden yellow
         static let maxHexValue: Int = 0xFFFFE0 // light yellow
     }
@@ -40,7 +41,10 @@ class ViewController: UIViewController {
         
         while colors.count < count {
             let randomHexValue = Int.random(in: constants.minHexValue...constants.maxHexValue)
-            let color = UIColor(hex: randomHexValue)
+
+            let hexString = String(format: "%06X", randomHexValue)
+            let color = UIColor(hex: hexString)
+            
             colors.insert(color)
         }
         
