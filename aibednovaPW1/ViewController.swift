@@ -29,7 +29,7 @@ class ViewController: UIViewController {
     
     // MARK: constants
     private enum constants {
-        static let animationDuration: CGFloat = 2
+        static let animationDuration: CGFloat = 1
         static let minHexValue: Int = 0xFFD700 // golden yellow
         static let maxHexValue: Int = 0xFFFFE0 // light yellow
     }
@@ -40,10 +40,7 @@ class ViewController: UIViewController {
         
         while colors.count < count {
             let randomHexValue = Int.random(in: constants.minHexValue...constants.maxHexValue)
-
-            let hexString = String(format: "%06X", randomHexValue)
-            let color = UIColor(hex: hexString)
-            
+            let color = UIColor(hex: randomHexValue)
             colors.insert(color)
         }
         

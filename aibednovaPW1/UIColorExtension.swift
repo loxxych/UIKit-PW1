@@ -15,9 +15,9 @@ extension UIColor {
         static let maxColorValue: CGFloat = 255
                 
         // bit masks for each color
-        static let redMask: UInt64 = 0xFF0000
-        static let greenMask: UInt64 = 0x00FF00
-        static let blueMask: UInt64 = 0x0000FF
+        static let redMask: Int = 0xFF0000
+        static let greenMask: Int = 0x00FF00
+        static let blueMask: Int = 0x0000FF
                 
         // bit shift for each color
         static let redShift: Int = 16
@@ -25,23 +25,11 @@ extension UIColor {
         static let blueShift: Int = 0
     }
     
-    convenience init(hex: String) {
-        // clear input of spaces, etc.
-        var hexString = hex.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
-        
-        // remove "#"
-        if hexString.hasPrefix("#") {
-            hexString.removeFirst()
-        }
-        
-        // convert hex to decimal
-        var rgbValue: UInt64 = 0
-        Scanner(string: hexString).scanHexInt64(&rgbValue)
-        
+    convenience init(hex: Int) {
         // extract color parts from input hex value
-        let red = CGFloat((rgbValue & hexConstants.redMask) >> hexConstants.redShift) / hexConstants.maxColorValue
-        let green = CGFloat((rgbValue & hexConstants.greenMask) >> hexConstants.greenShift) / hexConstants.maxColorValue
-        let blue = CGFloat((rgbValue & hexConstants.blueMask) >> hexConstants.blueShift) / hexConstants.maxColorValue
+        let red = CGFloat((hex & hexConstants.redMask) >> hexConstants.redShift) / hexConstants.maxColorValue
+        let green = CGFloat((hex & hexConstants.greenMask) >> hexConstants.greenShift) / hexConstants.maxColorValue
+        let blue = CGFloat((hex & hexConstants.blueMask) >> hexConstants.blueShift) / hexConstants.maxColorValue
         
         // initialize UIColor with extracted color values
         self.init(red: red, green: green, blue: blue, alpha: 1.0)
